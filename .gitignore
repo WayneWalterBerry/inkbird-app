@@ -1,0 +1,17 @@
+# Tuya/Inkbird device credentials — never commit these (see .github/skills/tuya-device-credentials)
+devices.json
+tuya-raw.json
+snapshot.json
+*.env
+.env.*
+tuya-credentials*
+**/tuyaCredentials.ts
+
+# macOS / Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/

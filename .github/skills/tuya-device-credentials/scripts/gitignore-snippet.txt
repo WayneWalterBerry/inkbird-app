@@ -1,0 +1,8 @@
+# Append these lines to the repo's .gitignore before running the tinytuya wizard.
+# These files contain Tuya Access ID/Secret, Device IDs, and local_key values — never commit them.
+devices.json
+tuya-raw.json
+snapshot.json
+*.env
+.env.*
+tuya-credentials*
